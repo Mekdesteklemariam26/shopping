@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const toRegister = document.getElementById("toRegister");
   const toLogin = document.getElementById("toLogin");
 
-  // Show Register Page
+  // Show Register Page    
   function showRegister(push = true) {
   function showRegister(push = true) {
     mainContent.style.display = "none";
@@ -65,4 +65,3 @@ document.addEventListener("DOMContentLoaded", () => {
   } else if (location.hash === "#login") {
     showLogin(false);
   }
-});
